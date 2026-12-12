@@ -7,9 +7,9 @@
 
 # Tool versions. CI pins the same versions (.github/workflows); bump together.
 ACTIONLINT_VERSION      ?= v1.7.12
-ZIZMOR_VERSION          ?= 1.32.0
-GH_ACTIONS_LOCK_VERSION ?= v0.4.1
-OSV_SCANNER_VERSION     ?= v2.7.0
+ZIZMOR_VERSION          ?= 1.33.1
+GH_ACTIONS_LOCK_VERSION ?= v0.5.1
+OSV_SCANNER_VERSION     ?= v2.7.1
 # Examples per property for test-fuzz (the deterministic default is in src/testing/property.ts).
 FC_NUM_RUNS             ?= 2000
 

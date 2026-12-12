@@ -26,7 +26,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: '26'
           package-manager-cache: false
@@ -68,7 +68,7 @@ jobs:
         with:
           persist-credentials: false # the release is created with gh and GH_TOKEN, not git push
 
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: '26'
           package-manager-cache: false
