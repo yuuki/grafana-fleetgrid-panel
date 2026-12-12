@@ -26,10 +26,10 @@ jobs:
     permissions:
       contents: read # the action's own checkout of the base branch uses GITHUB_TOKEN
     steps:
-      - uses: grafana/plugin-actions/create-plugin-update@create-plugin-update/v2.1.1
+      - uses: grafana/plugin-actions/create-plugin-update@create-plugin-update/v3.0.0
         with:
           # Make sure to save the token in your repository secrets as `GH_PAT_TOKEN`
           token: ${{ secrets.GH_PAT_TOKEN }}
-          # The action defaults to Node 20, but this repository needs Node >= 26 (.nvmrc, package.json
+          # The action defaults to Node 22, but this repository needs Node >= 26 (.nvmrc, package.json
           # engines) and @grafana/create-plugin 8.x needs Node >= 22.
           node-version: '26'
