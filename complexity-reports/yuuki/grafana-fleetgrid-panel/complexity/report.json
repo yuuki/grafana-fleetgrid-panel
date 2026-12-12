@@ -1,9 +1,9 @@
 {
   "repository": "yuuki/grafana-fleetgrid-panel/complexity",
   "ref": "refs/heads/main",
-  "commit": "7883277fdb6ca334cdf1d6c74ddce5709a4b4a26",
+  "commit": "10525e365883a00cdb3badf6034f54f90f7b6e6b",
   "base_ref": "refs/heads/main",
-  "timestamp": "2026-11-29T07:16:06.472140143Z",
+  "timestamp": "2026-12-12T14:28:20.225317515Z",
   "custom_metrics": [
     {
       "key": "code_complexity",
