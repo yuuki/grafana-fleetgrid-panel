@@ -12,7 +12,7 @@ workflows:
         - 'actions/setup-go@v7.1.0'
         - 'actions/setup-node@v7.2.0'
         - 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9'
-        - 'golangci/golangci-lint-action@v9.3.0'
+        - 'golangci/golangci-lint-action@v10.0.0'
         - 'grafana/plugin-actions@deploy-report-pages/v1.1.0'
         - 'grafana/plugin-actions@e2e-version/v4.0.1'
         - 'grafana/plugin-actions@upload-report-artifacts/v1.0.3'
@@ -34,7 +34,7 @@ workflows:
     '.github/workflows/security.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-go@v7.1.0'
-        - 'github/codeql-action@v4.39.6'
+        - 'github/codeql-action@v4.39.7'
 dependencies:
     'actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830':
         ref: 'v4.3.0'
@@ -101,14 +101,14 @@ dependencies:
         commit: 'sha1-cf430e030ddbb5b0abf93d22962f4752f3646cd9'
         owner_id: 44036562
         repo_id: 192625955
-    'github/codeql-action@v4.39.6':
-        ref: 'v4.39.6'
-        commit: 'sha1-819595899d1cfe1cc8699600736abce75d59edb3'
+    'github/codeql-action@v4.39.7':
+        ref: 'v4.39.7'
+        commit: 'sha1-536ab0cf61cdc964bbc218ac93b5274e7c297b2c'
         owner_id: 9919
         repo_id: 259445878
-    'golangci/golangci-lint-action@v9.3.0':
-        ref: 'v9.3.0'
-        commit: 'sha1-ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a'
+    'golangci/golangci-lint-action@v10.0.0':
+        ref: 'v10.0.0'
+        commit: 'sha1-7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6'
         owner_id: 35628013
         repo_id: 232539879
     'grafana/plugin-actions@2ff93fa50b3e5089f39aa406b1281b1009d14c0f':
