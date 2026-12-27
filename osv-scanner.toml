@@ -12,6 +12,13 @@ id = "GHSA-g3hv-75wg-m249"
 effectiveUntil = 2027-02-20
 reason = "minimatch 10 is required by Jest dev tooling; only the repository's own patterns reach it"
 
+# The same minimatch 10, and the minimatch 9 of fork-ts-checker-webpack-plugin 9.2.4 and glob 10.
+# The advisory needs minimatch.escape() on untrusted input.
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+effectiveUntil = 2027-02-20
+reason = "minimatch 9 and 10 are required by build and Jest dev tooling, which escapes no untrusted input"
+
 # glob 13 comes from Jest 30.5.2 and glob 10 from test-exclude 7 (Jest's coverage); the latest
 # releases of both still require glob 13 or older. glob 14 changes how ignore patterns are
 # resolved, so forcing it can change which test files Jest finds. The advisory needs an
@@ -20,6 +27,20 @@ reason = "minimatch 10 is required by Jest dev tooling; only the repository's ow
 id = "GHSA-3g3m-2fjr-6pw4"
 effectiveUntil = 2027-02-20
 reason = "glob 10 and 13 are required by Jest dev tooling, which passes no AbortSignal"
+
+# The same glob 13. The advisory needs untrusted ignore patterns.
+[[IgnoredVulns]]
+id = "GHSA-qxr8-q827-836c"
+effectiveUntil = 2027-02-20
+reason = "glob 13 is required by Jest dev tooling; only the repository's own ignore patterns reach it"
+
+# parse5 7 comes from jsdom 26, which jest-environment-jsdom 30.5.2 (the latest release) requires.
+# parse5 8, which has the fix, is ESM only and jsdom 26 loads it with require() inside Jest. Only
+# the HTML of the repository's own tests reaches it.
+[[IgnoredVulns]]
+id = "GHSA-wp8c-jm64-5g84"
+effectiveUntil = 2027-02-20
+reason = "parse5 7 is required by the jsdom of Jest; only the repository's own test HTML reaches it"
 
 # react-router 6.30 comes from @grafana/ui 12.4 through react-router-dom-v5-compat, which pins
 # it. Only react-router 7.18 has the fixes, and even @grafana/ui 13.3 still uses
@@ -32,5 +53,15 @@ reason = "react-router 6.30 is pinned by @grafana/ui 12.4; the plugin does not u
 
 [[IgnoredVulns]]
 id = "GHSA-wrjc-x8rr-h8h6"
+effectiveUntil = 2027-02-20
+reason = "react-router 6.30 is pinned by @grafana/ui 12.4; the plugin does not use it and Grafana provides @grafana/ui at runtime"
+
+[[IgnoredVulns]]
+id = "GHSA-x8j4-g9rr-8j87"
+effectiveUntil = 2027-02-20
+reason = "react-router 6.30 is pinned by @grafana/ui 12.4; the plugin does not use it and Grafana provides @grafana/ui at runtime"
+
+[[IgnoredVulns]]
+id = "GHSA-7m2v-44vx-v55w"
 effectiveUntil = 2027-02-20
 reason = "react-router 6.30 is pinned by @grafana/ui 12.4; the plugin does not use it and Grafana provides @grafana/ui at runtime"
