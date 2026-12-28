@@ -1,4 +1,4 @@
-import fc from 'fast-check';
+import * as fc from 'fast-check';
 import { DEFAULT_LEVEL, HierarchyNode, LevelDef, NormalizedRow, SpatialAggregation } from '../types';
 import { buildHierarchy, naturalCompare } from './hierarchy';
 import { attachCells } from './values';

@@ -1,4 +1,4 @@
-import fc from 'fast-check';
+import * as fc from 'fast-check';
 import { RangeOverride } from '../types';
 import { compileRangeOverrides, resolveCellRangeOverride, resolveRangeOverride } from './rangeOverrides';
 import { propertyParams } from '../testing/property';
@@ -56,12 +56,12 @@ describe('range overrides (properties)', () => {
         fc.array(override, { maxLength: 5 }),
         fc.constantFrom('A', 'B'),
         fc.array(sourceLabels, { maxLength: 5 }),
-        fc.infiniteStream(fc.nat()),
+        fc.iterator(fc.nat(), { minLength: Number.POSITIVE_INFINITY }),
         (overrides, refId, sets, picks) => {
           const rules = compileRangeOverrides(overrides);
           const shuffled = [...sets];
           for (let i = shuffled.length - 1; i > 0; i--) {
-            const j = picks.next().value % (i + 1);
+            const j = picks.next().value! % (i + 1);
             [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
           }
 

@@ -1,4 +1,4 @@
-import fc from 'fast-check';
+import * as fc from 'fast-check';
 import { CellModel } from '../types';
 import { cliffsDelta, compareCohorts, quantile } from './cohort';
 import { propertyParams } from '../testing/property';

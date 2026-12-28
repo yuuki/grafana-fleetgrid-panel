@@ -1,4 +1,4 @@
-import fc from 'fast-check';
+import * as fc from 'fast-check';
 import { compactHostlist, isHostlistName } from './hostlist';
 import { expandHostlist } from '../testing/hostlist';
 import { propertyParams } from '../testing/property';

@@ -1,4 +1,4 @@
-import fc from 'fast-check';
+import * as fc from 'fast-check';
 import { FieldType, ReducerID, toDataFrame } from '@grafana/data';
 import { normalizeFrames } from './normalize';
 import { propertyParams } from '../testing/property';
