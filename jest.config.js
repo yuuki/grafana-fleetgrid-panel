@@ -3,6 +3,7 @@
 process.env.TZ = 'UTC';
 
 const baseConfig = require('./.config/jest.config');
+const { grafanaESModules, nodeModulesToTransform } = require('./.config/jest/utils');
 
 module.exports = {
   // Jest configuration provided by Grafana scaffolding
@@ -13,4 +14,6 @@ module.exports = {
     // scaffold's `(t|j)sx?` transform does not match. Compile it with the same SWC settings.
     '^.+\\.mjs$': baseConfig.transform['^.+\\.(t|j)sx?$'],
   },
+  // fast-check 5 and its pure-rand dependency ship only ES modules.
+  transformIgnorePatterns: [nodeModulesToTransform([...grafanaESModules, 'fast-check', 'pure-rand'])],
 };
